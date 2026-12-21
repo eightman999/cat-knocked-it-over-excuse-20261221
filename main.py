@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "I did not knock it over. I conducted a gravity inspection, it failed immediately, and frankly the table should be embarrassed for presenting it."
+LINE = "I didn't knock it over - I tapped it once for quality control, gravity did the rest, and the table has been living a lie about being level."
 
 
 def main():
